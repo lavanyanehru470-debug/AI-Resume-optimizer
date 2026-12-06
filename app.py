@@ -95,7 +95,7 @@ if st.button("Generate Optimization", type="primary"):
         with st.spinner("Analyzing and crafting your output..."):
             try:
                 response = client.models.generate_content(
-                    model="gemini-2.5-flash",
+                    model="gemini-3.5-flash-lite",
                     contents=build_user_prompt(task, resume_text, jd_text),
                     config={
                         "system_instruction": SYSTEM_PROMPT,
